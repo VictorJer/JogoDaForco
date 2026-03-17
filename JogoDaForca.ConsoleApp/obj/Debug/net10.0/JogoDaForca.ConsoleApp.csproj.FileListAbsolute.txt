@@ -1,0 +1,15 @@
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\bin\Debug\net10.0\JogoDaForca.ConsoleApp.exe
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\bin\Debug\net10.0\JogoDaForca.ConsoleApp.deps.json
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\bin\Debug\net10.0\JogoDaForca.ConsoleApp.runtimeconfig.json
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\bin\Debug\net10.0\JogoDaForca.ConsoleApp.dll
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\bin\Debug\net10.0\JogoDaForca.ConsoleApp.pdb
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\JogoDaForca.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\JogoDaForca.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\JogoDaForca.ConsoleApp.AssemblyInfo.cs
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\JogoDaForca.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\JogoDaForca.ConsoleApp.sourcelink.json
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\JogoDaForca.ConsoleApp.dll
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\refint\JogoDaForca.ConsoleApp.dll
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\JogoDaForca.ConsoleApp.pdb
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\JogoDaForca.ConsoleApp.genruntimeconfig.cache
+C:\Users\victo\OneDrive\Documentos\JogoDaForco\JogoDaForca.ConsoleApp\obj\Debug\net10.0\ref\JogoDaForca.ConsoleApp.dll
